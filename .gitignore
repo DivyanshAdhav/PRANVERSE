@@ -17,10 +17,10 @@ dist/
 .env
 
 # Video files
-# *.mp4
-# *.mov
-# *.avi
-# *.mkv
+*.mp4
+*.mov
+*.avi
+*.mkv
 
 # Zip files
 *.zip

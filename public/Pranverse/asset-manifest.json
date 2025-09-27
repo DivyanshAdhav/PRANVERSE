@@ -1,9 +1,7 @@
 {
   "files": {
     "main.css": "/static/css/main.e1728752.css",
-    "main.js": "/static/js/main.4195bfad.js",
-    "static/media/reiki_founder.mp4": "/static/media/reiki_founder.d43133384cd68ff0f5a7.mp4",
-    "static/media/tarot_founder.mp4": "/static/media/tarot_founder.921dbc25c7572280b75f.mp4",
+    "main.js": "/static/js/main.2934d82a.js",
     "static/media/seminar1.png": "/static/media/seminar1.f97a2c4cd4ff52d49925.png",
     "static/media/seminar4.jpeg": "/static/media/seminar4.7980fb709de32fb139cb.jpeg",
     "static/media/achievement1.jpeg": "/static/media/achievement1.e29e0147e3396b9aae5d.jpeg",
@@ -32,10 +30,10 @@
     "static/media/slick.woff": "/static/media/slick.295183786cd8a1389865.woff",
     "index.html": "/index.html",
     "main.e1728752.css.map": "/static/css/main.e1728752.css.map",
-    "main.4195bfad.js.map": "/static/js/main.4195bfad.js.map"
+    "main.2934d82a.js.map": "/static/js/main.2934d82a.js.map"
   },
   "entrypoints": [
     "static/css/main.e1728752.css",
-    "static/js/main.4195bfad.js"
+    "static/js/main.2934d82a.js"
   ]
 }
