@@ -1,14 +1,7 @@
 {
   "files": {
     "main.css": "/static/css/main.e1728752.css",
-    "main.js": "/static/js/main.dfc9f509.js",
-    "static/media/saturday.mp4": "/static/media/saturday.0d08160cafd79f287bf0.mp4",
-    "static/media/monday.mp4": "/static/media/monday.5b227007666d4318f0ce.mp4",
-    "static/media/wednesday.mp4": "/static/media/wednesday.a9dabe14d4e09a9bcfdc.mp4",
-    "static/media/thursday.mp4": "/static/media/thursday.bb27a06e5ac269c0e8be.mp4",
-    "static/media/sunday.mp4": "/static/media/sunday.6b06accdbbfbc0386b15.mp4",
-    "static/media/friday.mp4": "/static/media/friday.d84976e25017ee695ddf.mp4",
-    "static/media/tuesday.mp4": "/static/media/tuesday.11138ea001a29b1e8176.mp4",
+    "main.js": "/static/js/main.4195bfad.js",
     "static/media/reiki_founder.mp4": "/static/media/reiki_founder.d43133384cd68ff0f5a7.mp4",
     "static/media/tarot_founder.mp4": "/static/media/tarot_founder.921dbc25c7572280b75f.mp4",
     "static/media/seminar1.png": "/static/media/seminar1.f97a2c4cd4ff52d49925.png",
@@ -39,10 +32,10 @@
     "static/media/slick.woff": "/static/media/slick.295183786cd8a1389865.woff",
     "index.html": "/index.html",
     "main.e1728752.css.map": "/static/css/main.e1728752.css.map",
-    "main.dfc9f509.js.map": "/static/js/main.dfc9f509.js.map"
+    "main.4195bfad.js.map": "/static/js/main.4195bfad.js.map"
   },
   "entrypoints": [
     "static/css/main.e1728752.css",
-    "static/js/main.dfc9f509.js"
+    "static/js/main.4195bfad.js"
   ]
 }

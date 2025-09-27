@@ -1,16 +1,35 @@
-# Node.js
+# Node modules
 node_modules/
-npm-debug.log
-yarn-error.log
 
-# Build output
-dist/
+# Logs
+logs/
+*.log
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Build folders
 build/
+dist/
 
 # Environment files
 .env
-.env.local
 
-# Logs
-logs
-*.log
+# Video files
+# *.mp4
+# *.mov
+# *.avi
+# *.mkv
+
+# Zip files
+*.zip
+
+# Other large media files (optional)
+*.wmv
+*.flv
+*.webm
+
+# IDE files (optional)
+.vscode/
+.idea/

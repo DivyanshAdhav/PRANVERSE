@@ -109,8 +109,8 @@ mongoose
 const route = require("./route");
 const contactRoute = require("./contactroute");
 const courseRoute = require("./courseroute");
-const testimonialRoute = require("./testimonialroute");
-const faqRoute = require("./faqroute");
+// const testimonialRoute = require("./testimonialroute");
+// const faqRoute = require("./faqroute");
 const productRoute = require("./productroute");
 const serviceRoute = require("./serviceRoute");
 const paymentRoute = require("./paymentRoutes");
@@ -120,8 +120,8 @@ const orderRoute = require("./orderroutes");
 app.use("/api", route);
 app.use("/api", contactRoute);
 app.use("/api", courseRoute);
-app.use("/api", testimonialRoute);
-app.use("/api", faqRoute);
+// app.use("/api", testimonialRoute);
+// app.use("/api", faqRoute);
 app.use("/api", productRoute);
 app.use("/api", serviceRoute);
 app.use("/api", paymentRoute);
@@ -129,16 +129,16 @@ app.use("/api", orderRoute);
 
 // ----------------- FRONTEND BUILDS -----------------
 const pranversePath = path.join(__dirname, "public", "Pranverse");
-const dashboardPath = path.join(__dirname, "public", "Dashboard");
+// const dashboardPath = path.join(__dirname, "public", "Dashboard");
 
 // Serve static assets
 app.use("/", express.static(pranversePath));
-app.use("/dashboard", express.static(dashboardPath));
+// app.use("/dashboard", express.static(dashboardPath));
 
 // Fallback for React Router
-app.get("/dashboard/*", (req, res) => {
-  res.sendFile(path.join(dashboardPath, "index.html"));
-});
+// app.get("/dashboard/*", (req, res) => {
+//   res.sendFile(path.join(dashboardPath, "index.html"));
+// });
 
 app.get("*", (req, res) => {
   res.sendFile(path.join(pranversePath, "index.html"));

@@ -31,31 +31,31 @@ const router = express.Router();
 const Registration = require("./authmodel"); // use your model
 
 // Get all
-router.get("/registrations", async (req, res) => {
+router.get("/api/registrations", async (req, res) => {
   const regs = await Registration.find();
   res.json(regs);
 });
 
 // Get one
-router.get("/registrations/:id", async (req, res) => {
+router.get("/api/registrations/:id", async (req, res) => {
   const reg = await Registration.findById(req.params.id);
   res.json(reg);
 });
 
 // Create
-router.post("/registrations", async (req, res) => {
+router.post("/api/registrations", async (req, res) => {
   const newReg = await Registration.create(req.body);
   res.json(newReg);
 });
 
 // Update
-router.put("/registrations/:id", async (req, res) => {
+router.put("/api/registrations/:id", async (req, res) => {
   const updated = await Registration.findByIdAndUpdate(req.params.id, req.body, { new: true });
   res.json(updated);
 });
 
 // Delete
-router.delete("/registrations/:id", async (req, res) => {
+router.delete("/api/registrations/:id", async (req, res) => {
   await Registration.findByIdAndDelete(req.params.id);
   res.json({ msg: "Deleted" });
 });
